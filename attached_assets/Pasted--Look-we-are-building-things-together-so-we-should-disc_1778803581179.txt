@@ -1,0 +1,38 @@
+“Look, we are building things together, so we should discuss some things — actually, a lot of things.
+
+First of all, the biggest and most attractive part of this main project will be that the AI should behave 101% like a human. Our AI should act exactly like a real human being, so that things like CAPTCHA or ‘Are you a robot?’ systems cannot detect that it is an AI. This is going to be a very high-level feature.
+
+And now, we are going to master some specific things. I have decided that giving the AI complete control over every single thing or every single website may not be the best idea. So, I made a list of specific things that we should connect and focus on.
+
+You should also tell me what else we should connect, because these are just the problems or needs that I personally thought about. Other users may have different needs and different things they would want to connect. So you should suggest those too.
+
+Or maybe we can create a system where, if a user wants to connect something else, they can simply paste its URL or link, and the AI will analyze it and understand what that thing actually is. I’m just speaking in a broad sense right now. I don’t fully know how it will technically work — these are just thoughts that came into my mind, and I shared them with you because I trust you like a brother.
+
+So, I made a list of the areas where we want the AI to gain mastery. And you should also give suggestions.
+
+The list is:
+
+* Gmail
+* Replit
+* Emergent
+* Social media apps like X, Instagram, Facebook, YouTube, and Reddit
+* Marketing tools, or tools for creating ads, like AdsGPT and HeyGen
+* Other AIs as well, such as ChatGPT, PurpleXT, and Google’s AI-powered search engine where the AI can search for things automatically
+
+After that, there’s Sendora.me, which I personally created. With that, many temporary email addresses can be generated. So if the AI needs access somewhere, it can go there, create temporary emails, receive OTPs there, and use them.
+
+Then there’s access to Brave Browser, Chrome, and Opera. These three browsers. And also an alarm system.
+
+Now listen — all of this is about websites, but if the user wants, they should also be able to connect apps. And professionally, we will build this as a desktop app.
+
+A desktop app can be built for free too, right? We won’t publish it on the Microsoft Store. Instead, people can directly download it from our website.
+
+So overall, this is the rough idea I explained. And the thing I mentioned earlier — if the user wants to connect something else, they can paste the link, and the AI should understand what that thing is. Or maybe the user themselves can explain what it is. You tell me how it should work, whether this idea should stay or not, or whether there’s an even better approach.
+
+I’m just telling you the thoughts I had in my mind. Maybe there are much better ideas that I don’t even know about, because this is my first time doing something like this. So you should guide me and tell me everything. I completely trust you.
+
+And you are also free to suggest anything. If you think something should not be done this way, then tell me. For example, maybe users would want to connect completely different kinds of tools or systems. Personally, I still like the idea of giving users freedom to connect things.
+
+But now it’s your choice, brother. I depend on your judgment. Whatever you say, I’ll follow.
+
+And if you want to give more suggestions or ideas, you are completely free to do that. I trust you fully.”
